@@ -1,7 +1,7 @@
 ## **Linguaggio di programmazione e programma** <br>
 Il linguaggio utilizzato è il Java conforme all’IDE NetBeans v8.0.2.
 Il programma punta a ad inviare linee di testo da un programma, che diventa quindi il client, ad un altro, che diventa quindi il server, anche remoto.
-Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire il tutto.
+Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire il tutto. <br> <br>
 
 
 ## **Suddivisione dei file** 
@@ -22,7 +22,7 @@ S.2 socketWorker.java gestisce la connessione al socket da parte di un client, e
 C.1  ClientTesto.java contiene le righe di programmazione che permettono di connettersi al ServerTestoMultiThreaded.java sfruttando i sockets.
 Sempre questo programma si occupa di inviare il testo tramite linea di comando ed utilizza un thread per ricevere i messaggi dal server.
 
-C.2  Listener.java è un file contenente la classe runnable, questa permette di agire sul client alla ricezione del testo da parte del server <br>
+C.2  Listener.java è un file contenente la classe runnable, questa permette di agire sul client alla ricezione del testo da parte del server <br> <br>
 
 
 ## **Scelte di programmazione** <br>
