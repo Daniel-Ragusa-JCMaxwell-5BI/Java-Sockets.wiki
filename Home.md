@@ -29,3 +29,12 @@ C.2  Listener.java è un file contenente la classe runnable, questa permette di 
 ## **Scelte di programmazione** <br>
 
 ...Work in progress...
+
+
+
+
+
+**_Credits to_**
+_Jianu Alina_ <br>
+_Ragusa Daniel_ <br>
+_Stropiana Alessandro_
