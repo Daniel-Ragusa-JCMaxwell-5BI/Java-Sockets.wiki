@@ -8,21 +8,21 @@ Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire
 La cartella principale “Java-Sockets-master” è così suddivisa: <br>
 
 > 1) <u>Server</u>: <br>
->>      1. ServerTestoMultiThread.java <br>
->>      2. socketWorker.java <br>
+>>      1. ServerTestoMultiThread.java 
+>>      2. socketWorker.java 
 
 > 2) <u>Client</u>: <br>
->>      1. ClientTest.java <br>
->>      2. Listener.java <br>
+>>      1. ClientTest.java
+>>      2. Listener.java 
 
-S.1 ServerTestoMultiThreaded.java è il file contenente il codice utilizzato per il server, quest’ultimo attende, controlla e gestisce le richieste di connessioni dei vari clients, gestendoli contemporaneamente tramite la generazione di un socket “worker” a connessione.
+> S.1 ServerTestoMultiThreaded.java è il file contenente il codice utilizzato per il server, quest’ultimo attende, controlla e gestisce le richieste di connessioni dei vari clients, gestendoli contemporaneamente tramite la generazione di un socket “worker” a connessione.
 
-S.2 socketWorker.java gestisce la connessione al socket da parte di un client, esso manipola ed elabora il testo ricevuto.
+> S.2 socketWorker.java gestisce la connessione al socket da parte di un client, esso manipola ed elabora il testo ricevuto.
 
-C.1  ClientTesto.java contiene le righe di programmazione che permettono di connettersi al ServerTestoMultiThreaded.java sfruttando i sockets.
+> C.1  ClientTesto.java contiene le righe di programmazione che permettono di connettersi al ServerTestoMultiThreaded.java sfruttando i sockets.
 Sempre questo programma si occupa di inviare il testo tramite linea di comando ed utilizza un thread per ricevere i messaggi dal server.
 
-C.2  Listener.java è un file contenente la classe runnable, questa permette di agire sul client alla ricezione del testo da parte del server <br> <br>
+> C.2  Listener.java è un file contenente la classe runnable, questa permette di agire sul client alla ricezione del testo da parte del server <br> <br>
 
 
 ## **Scelte di programmazione** <br>
