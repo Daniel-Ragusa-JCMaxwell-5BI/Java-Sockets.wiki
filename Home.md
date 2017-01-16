@@ -23,5 +23,5 @@ Sempre questo programma si occupa di inviare il testo tramite linea di comando e
 C.2  Listener.java è un file contenente la classe runnable, questa permette di agire sul client alla ricezione del testo da parte del server
 
 
-- Scelte di programmazione
+- Scelte di programmazione <br>
 ...Work in progress...
