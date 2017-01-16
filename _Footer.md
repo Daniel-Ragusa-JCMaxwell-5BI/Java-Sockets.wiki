@@ -1,1 +1,1 @@
-created by: Ragusa Daniel - Stropiana Alessandro - Jiano Alina
+credits by: Ragusa Daniel - Stropiana Alessandro - Jiano Alina
