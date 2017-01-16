@@ -3,7 +3,6 @@ Il linguaggio utilizzato è il Java conforme all’IDE NetBeans v8.0.2.
 Il programma punta a ad inviare linee di testo da un programma, che diventa quindi il client, ad un altro, che diventa quindi il server, anche remoto.
 Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire il tutto.
 <hr>
-<br>
 
 ## **Suddivisione dei file** 
 La cartella principale “Java-Sockets-master” è così suddivisa: <br>
