@@ -1,1 +1,13 @@
-### credits by: Jianu Alina - Ragusa Daniel - Stropiana Alessandro
+# ### credits by: Ragusa Daniel
+***
+ - Jiano Alina - Stropiana Alessandro
+
+***
+
+***
+
+***
+
+***
+
+***
