@@ -7,11 +7,11 @@ Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire
 • Suddivisione dei file
 La cartella principale “Java-Sockets-master” è così suddivisa:
 - Server:
-     1. ServerTestoMultiThread.java
-     2. socketWorker.java
+     I. ServerTestoMultiThread.java
+     II. socketWorker.java
 - Client:
-     1. ClientTest.java
-     2. Listener.java
+     I. ClientTest.java
+     II. Listener.java
 
 S.1 ServerTestoMultiThreaded.java è il file contenente il codice utilizzato per il server, quest’ultimo attende, controlla e gestisce le richieste di connessioni dei vari clients, gestendoli contemporaneamente tramite la generazione di un socket “worker” a connessione.
 
