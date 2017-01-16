@@ -16,7 +16,7 @@ La cartella principale “Java-Sockets-master” è così suddivisa: <br>
 >      1. ClientTest.java
 >      2. Listener.java 
 
-S.1 ServerTestoMultiThreaded.java è il file contenente il codice utilizzato per il server, quest’ultimo attende, controlla e gestisce le richieste di connessioni dei vari clients, gestendoli contemporaneamente tramite la generazione di un socket “worker” a connessione.
+<br> S.1 ServerTestoMultiThreaded.java è il file contenente il codice utilizzato per il server, quest’ultimo attende, controlla e gestisce le richieste di connessioni dei vari clients, gestendoli contemporaneamente tramite la generazione di un socket “worker” a connessione.
 
 S.2 socketWorker.java gestisce la connessione al socket da parte di un client, esso manipola ed elabora il testo ricevuto.
 
