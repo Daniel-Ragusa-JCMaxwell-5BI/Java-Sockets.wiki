@@ -2,6 +2,7 @@
 Il linguaggio utilizzato è il Java conforme all’IDE NetBeans v8.0.2.
 Il programma punta a ad inviare linee di testo da un programma, che diventa quindi il client, ad un altro, che diventa quindi il server, anche remoto.
 Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire il tutto.
+<br>
 <hr>
 
 ## **Suddivisione dei file** 
@@ -26,7 +27,6 @@ Sempre questo programma si occupa di inviare il testo tramite linea di comando e
 
 C.2  Listener.java è un file contenente la classe runnable, questa permette di agire sul client alla ricezione del testo da parte del server
 <hr>
-<br>
 ## **Scelte di programmazione** <br>
 
 ...Work in progress...
