@@ -7,13 +7,13 @@ Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire
 ## **Suddivisione dei file** 
 La cartella principale “Java-Sockets-master” è così suddivisa: <br>
 
-1) <u>Server</u>: <br>
->>      1. ServerTestoMultiThread.java 
->>      2. socketWorker.java 
+1) <u>**Server**</u>: <br>
+>      1. ServerTestoMultiThread.java 
+>      2. socketWorker.java 
 
-2) <u>Client</u>: <br>
->>      1. ClientTest.java
->>      2. Listener.java 
+2) <u>**Client**</u>: <br>
+>      1. ClientTest.java
+>      2. Listener.java 
 
 <hr> 
 
