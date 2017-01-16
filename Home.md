@@ -4,7 +4,7 @@ Il programma punta a ad inviare linee di testo da un programma, che diventa quin
 Si utilizzano i sockets per permettere la comunicazione ed i threads per gestire il tutto.
 
 
-**Suddivisione dei file**
+## **Suddivisione dei file** 
 La cartella principale “Java-Sockets-master” è così suddivisa: <br>
 
 1) <u>Server</u>: <br>
