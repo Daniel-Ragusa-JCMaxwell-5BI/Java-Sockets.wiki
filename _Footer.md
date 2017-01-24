@@ -1,2 +1,2 @@
-credits by: Jianu Alina -Ragusa Daniel - Stropiana Alessandro
+credits to: Jianu Alina -Ragusa Daniel - Stropiana Alessandro
 
